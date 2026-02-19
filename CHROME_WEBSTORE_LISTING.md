@@ -68,7 +68,7 @@ SnapFetch does not collect, store, or transmit any personal data. All processing
 SnapFetch is an independent tool and is not affiliated with Instagram, TikTok, Twitter/X, or Reddit. Please respect copyright and only download content you have permission to use.
 
 **Questions or Feedback?**
-Visit our GitHub repository: https://github.com/ramagusti/social-media-downloader
+Visit our GitHub repository: https://github.com/ramagusti/snapfetch
 
 ---
 

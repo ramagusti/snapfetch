@@ -1,11 +1,11 @@
 # 📥 SnapFetch - Social Media Downloader Chrome Extension
 
-[![GitHub Release](https://img.shields.io/badge/Download-Latest%20Release-green)](https://github.com/ramagusti/social-media-downloader/releases)
+[![GitHub Release](https://img.shields.io/badge/Download-Latest%20Release-green)](https://github.com/ramagusti/snapfetch/releases)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Submitting-orange)](#)
 
 > **Download images and videos from Instagram, TikTok, Twitter/X, and Reddit with one click.** Fast, free, and privacy-focused.
 
-![SnapFetch Logo](https://github.com/ramagusti/social-media-downloader/raw/main/icons/icon128.png)
+![SnapFetch Logo](https://github.com/ramagusti/snapfetch/raw/main/icons/icon128.png)
 
 ## ✨ What It Does
 
@@ -36,7 +36,7 @@
 *Coming soon - awaiting approval*
 
 ### Option 2: Download from GitHub
-1. Download the latest release: **[snapfetch-v1.0.1.zip](https://github.com/ramagusti/social-media-downloader/releases/download/v1.0.1/snapfetch-v1.0.1.zip)**
+1. Download the latest release: **[snapfetch-v1.0.1.zip](https://github.com/ramagusti/snapfetch/releases/download/v1.0.1/snapfetch-v1.0.1.zip)**
 2. Extract the ZIP file
 3. Open Chrome → `chrome://extensions/`
 4. Enable "Developer mode" (top right)
@@ -45,8 +45,8 @@
 
 ### Option 3: Build from Source
 ```bash
-git clone https://github.com/ramagusti/social-media-downloader.git
-cd social-media-downloader
+git clone https://github.com/ramagusti/snapfetch.git
+cd snapfetch
 # Load folder in Chrome extensions
 ```
 
@@ -88,7 +88,7 @@ Social media platforms make it unnecessarily difficult to save content you've cr
 ## 📂 File Structure
 
 ```
-social-media-downloader/
+snapfetch/
 ├── manifest.json          # Extension configuration
 ├── popup.html/.css/.js    # Extension popup UI
 ├── content.js             # Content script (page interaction)

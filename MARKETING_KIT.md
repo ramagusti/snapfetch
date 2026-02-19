@@ -73,7 +73,7 @@ Tired of complicated tools that require accounts, have watermarks, or don't work
 - Completely free & open source
 
 **Chrome Web Store:** [Link]
-**GitHub:** https://github.com/ramagusti/social-media-downloader
+**GitHub:** https://github.com/ramagusti/snapfetch
 
 Would love your feedback!
 
@@ -147,7 +147,7 @@ SnapFetch is a free Chrome extension that lets you download images and videos fr
 
 **Get it free:** [Chrome Web Store Link]
 
-**See the code:** https://github.com/ramagusti/social-media-downloader
+**See the code:** https://github.com/ramagusti/snapfetch
 
 Would love your feedback!
 
